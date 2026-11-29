@@ -1,0 +1,37 @@
+name: Bug Report
+description: Report a crash, connection issue, input bug, or visual glitch in Monis
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Connect from iPhone to Mac over Wi-Fi / 5G
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: App & OS versions
+      placeholder: "e.g., Monis Mac 1.0, iOS 18.x, macOS 15.x"
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Connection type
+      options:
+        - Local Wi-Fi (LAN)
+        - Cellular / Remote (5G / WAN)
+        - Both / Not sure
+    validations:
+      required: true

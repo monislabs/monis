@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Monis Website
+    url: https://monislabs.com
+    about: Product overview, setup guide, and downloads
+  - name: Email Support
+    url: mailto:support@monislabs.com
+    about: Private account, billing, or diagnostic inquiries
