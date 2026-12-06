@@ -18,11 +18,11 @@ This public repository is the home for:
 
 ## Highlights
 
-- **Native Apple Pipeline:** Hardware-accelerated `ScreenCaptureKit` capture, `VideoToolbox` H.264 encoding/decoding, and `Metal` rendering tuned for sharp text and low latency.
+- **Native Apple Pipeline:** Hardware-accelerated `ScreenCaptureKit` capture, `VideoToolbox` H.264/HEVC encoding/decoding, and `Metal` rendering tuned for sharp text and low latency.
 - **Built for Touch & Trackpad:** Seamless switching between precision virtual trackpad and direct touch, plus Mac shortcuts, system keys, and native IME typing.
 - **Native PTY Terminal:** Jump straight into a fast native shell on your Mac without squinting at a zoomed desktop window.
-- **Files & Clipboard:** Transfer files through a dedicated shared directory and keep clipboard text in sync across paired devices.
-- **End-to-End Encrypted & Private:** Explicit Mac-side pairing approval with credentials stored only in your Apple Keychain. Monis Labs LLC never collects, views, or stores your screen, keystrokes, files, or clipboard contents.
+- **Files & Clipboard:** Transfer files through a dedicated shared directory and keep clipboard text and photos in sync across paired devices.
+- **Post-Quantum Hybrid End-to-End Security:** Peer authentication and signaling combine **NIST FIPS 203 (`ML-KEM-768 + X25519`)** hybrid key establishment and **NIST FIPS 204 (`ML-DSA-65 + Ed25519`)** dual signatures with explicit Mac-side pairing approval and `256-bit` secrets stored only in your Apple Keychain. Monis Labs LLC never collects, views, or stores your screen, keystrokes, files, or clipboard contents.
 
 ## Self-Hosting (Open Source)
 
