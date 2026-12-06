@@ -1,73 +1,48 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/monis-hero-zh-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/monis-hero-zh-light.svg">
-    <img alt="Monis" src="docs/assets/monis-hero-zh-light.svg" width="100%">
-  </picture>
-</p>
+<img src="docs/assets/app-icon.png" width="68" height="68" alt="Monis">
 
-<p align="center">
-  <a href="README.md">English</a> | <strong>简体中文</strong>
-</p>
+# Monis
 
-<p align="center">
-  <a href="https://monislabs.com/zh-hans/"><img alt="官方网站" src="https://img.shields.io/badge/Website-monislabs.com-0F172A.svg"></a>
-  <a href="https://monislabs.com/zh-hans/download.html"><img alt="下载客户端" src="https://img.shields.io/badge/Download-macOS_%26_TestFlight-2563EB.svg"></a>
-  <a href="https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md"><img alt="开源自建服务端" src="https://img.shields.io/badge/Self--Host-Monis_Server_(Apache_2.0)-059669.svg"></a>
-  <a href="https://github.com/monislabs/monis/issues"><img alt="问题反馈" src="https://img.shields.io/github/issues/monislabs/monis?color=475569&label=Issues"></a>
-</p>
+面向 iPhone、iPad 与 Mac 的原生远程 Mac 访问工具。
 
-**Monis** 是一款专为 Apple 生态原生打造的远程桌面与生产力工具，让你随时通过 iPhone、iPad 或另一台 Mac 流畅访问并操控自己的 Mac——无论在家连局域网 Wi-Fi，还是出门在外使用 5G 蜂窝网络与 Tailscale / VPN。
-
-本仓库用于汇总 Monis 版本动态、使用说明、**[问题反馈（Bug Report）](https://github.com/monislabs/monis/issues/new?template=bug_report.yml)** 与 **[功能建议（Feature Request）](https://github.com/monislabs/monis/issues/new?template=feature_request.yml)**。如果你希望在自有云主机或内网独立部署跨网握手服务，请查看官方开源服务端仓库：**[Monis Server（`monislabs/coordinator`）](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md)**。
+[English](README.md) · **简体中文** · [monislabs.com](https://monislabs.com/zh-hans/) · [使用指南](https://monislabs.com/zh-hans/guide) · [开源自建服务端](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md) · [问题反馈](https://github.com/monislabs/monis/issues)
 
 ---
 
-## 核心特性
+**Monis** 让你通过 iPhone、iPad 或另一台 Mac 在局域网 Wi-Fi、5G 蜂窝网络或 Tailscale / VPN 下直接连接并操控自己的 Mac——底层直接基于 macOS 与 iOS 系统级音视频、输入与安全框架构建。
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/monis-capabilities-zh-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/monis-capabilities-zh-light.svg">
-    <img alt="Monis 核心特性" src="docs/assets/monis-capabilities-zh-light.svg" width="100%">
-  </picture>
-</p>
+本仓库用于汇总产品说明、**[问题反馈（Bug Report）](https://github.com/monislabs/monis/issues/new?template=bug_report.yml)** 与 **[功能建议（Feature Request）](https://github.com/monislabs/monis/issues/new?template=feature_request.yml)**。如需在自有服务器或内网部署信令与 STUN 寻址节点，请参阅开源仓库 **[Monis Server（`monislabs/coordinator`）](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md)**。
 
-| 体验维度 | 功能亮点 |
+## 架构与核心能力
+
+| 子系统 | 实现说明 |
 | :--- | :--- |
-| **原生音画管线** | 基于 `ScreenCaptureKit` 采集、`VideoToolbox` 硬件 H.264/HEVC 编解码与 `Metal` 渲染，文字锐利跟手；支持外接多显示器一键切换，以及不打断手机后台音乐的按需远端系统声音。 |
-| **触控、触控板与输入** | 精准虚拟触控板与直触模式随时切换，提供可自定义 Mac 快捷键栏、中英日韩输入法与语音输入，并支持远程安全锁屏与密码解锁。 |
-| **终端、文件与剪贴板** | 内置独立原生 PTY 终端（无需在手机小屏上放大桌面敲命令），配合指定共享目录文件互传与跨端剪贴板图文同步。 |
-| **全网络平滑漫游** | 局域网自动零配置发现，外出支持 Wi-Fi 与 5G 无缝切换，并原生识别 Tailscale / VPN 虚拟网卡直连。 |
-| **后量子点对点隐私安全** | 画面与控制流始终在已配对设备间点对点直连传输，结合 **NIST FIPS 203（`X25519MLKEM768`）** 混合密钥协商与 **NIST FIPS 204（`ML-DSA-65 + Ed25519`）** 双重签名认证。Monis Labs 绝不中转、查看或存储你的屏幕画面、按键与文件。 |
+| **桌面画面与系统音频** | `ScreenCaptureKit` 屏幕采集、`VideoToolbox` 硬件 H.264/HEVC 编解码、`Metal` 渲染与多显示器一键切换；支持静音门限检测的按需系统音频（`mixWithOthers` 混音，不打断手机音乐、不触发通话音质降级）。 |
+| **触控、触控板与键盘** | 精准虚拟触控板与直触模式随时切换，支持可自定义 Mac 快捷键栏、中英日韩输入法、语音输入，以及远程锁屏与密码解锁。 |
+| **原生终端、文件与剪贴板** | 内置独立原生 PTY 终端（无需在小屏上缩放桌面敲命令），配合受控共享目录文件互传与跨设备图文剪贴板同步。 |
+| **跨网络平滑漫游** | 局域网零配置自动发现，5G 有界低延迟抗抖动缓冲，Wi-Fi 与蜂窝网络在线无缝切换不断流，并实时感知 Tailscale / VPN 虚拟网卡。 |
+| **端到端后量子安全** | 音画与控制流始终通过点对点 `DTLS-SRTP` / `SCTP` 直连传输，采用 **NIST FIPS 203（`X25519MLKEM768`）** 混合密钥协商与 **NIST FIPS 204（`ML-DSA-65 + Ed25519`）** 双重签名认证。Monis Labs 不中转、查看或存储任何屏幕内容、按键与文件。 |
 
----
+## 系统要求与获取方式
 
-## 下载与系统要求
-
-- **获取客户端：** **[monislabs.com/zh-hans/download.html](https://monislabs.com/zh-hans/download.html)**（macOS 安装包与 iOS / iPadOS TestFlight）
-- **连接与配置指南：** **[monislabs.com/zh-hans/guide.html](https://monislabs.com/zh-hans/guide.html)**
-- **系统版本要求：**
-  - **macOS 端：** macOS 14.4 Sonoma 及以上（支持 Apple Silicon 与 Intel；macOS 26+ 自动启用完整后量子混合加密）
+- **获取客户端：** [monislabs.com/zh-hans/download](https://monislabs.com/zh-hans/download)
+- **连接与配置指南：** [monislabs.com/zh-hans/guide](https://monislabs.com/zh-hans/guide)
+- **支持系统版本：**
+  - **macOS 端：** macOS 14.4 Sonoma 及以上（`arm64` + `x86_64` 通用二进制；macOS 26+ 自动启用完整后量子混合密钥交换）
   - **iPhone 与 iPad 端：** iOS 26 / iPadOS 26 及以上
 
----
+## 可选自建服务端（Apache 2.0）
 
-## 可选开源自建服务端（Apache 2.0）
-
-Monis 开箱已自带跨网连接能力，普通用户无需配置服务器。若你希望跨网信令与 STUN 打洞完全运行在自己的云主机上，可通过一行命令部署开源服务端 **[Monis Server](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md)**（内存占用 `< 15 MB`，零媒体中转）：
+Monis 默认开箱即可跨网连接，无需额外部署服务器。若希望信令握手与 RFC 5389 STUN 打洞完全运行在自有云主机上，可通过一行命令部署 **[Monis Server](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md)**（常驻内存 `< 15 MB` 静态 Go 二进制，零媒体中转）：
 
 ```bash
 curl -fsSL https://monislabs.com/selfhost.sh | sudo bash
 ```
 
-随后将终端输出的 **`[Mac Connection Code]`** 粘贴至 **Mac 端 Monis -> 设置 -> 连接服务 -> 自建服务** 即可使用，支持裸公网 IPv4 / IPv6 与自定义域名，免手动安装证书。
-
----
+将终端输出的 `[Mac Connection Code]` 粘贴至 **Mac 端 Monis -> 设置 -> 连接服务 -> 自建服务** 即可启用，同时支持裸公网 IPv4/IPv6（内嵌 P-256 根证书锚定，免装系统描述文件）与自有域名证书。
 
 ## 反馈与支持
 
 - **提交问题反馈：** [新建 Bug Report](https://github.com/monislabs/monis/issues/new?template=bug_report.yml)
 - **提交功能建议：** [新建 Feature Request](https://github.com/monislabs/monis/issues/new?template=feature_request.yml)
-- **联系支持邮箱：** [support@monislabs.com](mailto:support@monislabs.com)
-- **隐私与服务条款：** [隐私政策](https://monislabs.com/zh-hans/privacy.html) | [服务条款](https://monislabs.com/zh-hans/terms.html)
+- **支持邮箱：** [support@monislabs.com](mailto:support@monislabs.com) · **安全上报：** [security@monislabs.com](mailto:security@monislabs.com)
+- **法律条款：** [隐私政策](https://monislabs.com/zh-hans/privacy) · [服务条款](https://monislabs.com/zh-hans/terms)
