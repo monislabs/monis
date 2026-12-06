@@ -1,37 +1,39 @@
-name: Bug Report
-description: Report a crash, connection issue, input bug, or visual glitch in Monis
+name: Bug Report / 问题反馈
+description: Report a connection issue, crash, input bug, or visual glitch in Monis / 反馈连接、闪退、输入或显示异常
 labels: ["bug"]
 body:
   - type: textarea
     id: description
     attributes:
-      label: What happened?
-      description: A clear description of the issue.
+      label: What happened? / 问题描述
+      description: Briefly describe what went wrong and what you expected to happen. / 请简述出现的问题及预期表现。
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
+      label: Steps to reproduce / 复现步骤
       placeholder: |
-        1. Connect from iPhone to Mac over Wi-Fi / 5G
+        1. Connect from iPhone to Mac over 5G / Wi-Fi
         2. ...
     validations:
       required: true
   - type: input
     id: versions
     attributes:
-      label: App & OS versions
-      placeholder: "e.g., Monis Mac 1.0, iOS 18.x, macOS 15.x"
+      label: App & OS versions / 客户端与系统版本
+      placeholder: "e.g., Monis 1.0.0 (261206.6), iOS 26.x, macOS 26.x / 15.x"
     validations:
       required: true
   - type: dropdown
     id: network
     attributes:
-      label: Connection type
+      label: Connection type / 网络连接方式
       options:
-        - Local Wi-Fi (LAN)
-        - Cellular / Remote (5G / WAN)
-        - Both / Not sure
+        - Local Wi-Fi / Ethernet (局域网直连)
+        - Cellular 5G / Remote Wi-Fi — Official Service (跨网官方服务)
+        - Self-Hosted Monis Server (自建开源服务端)
+        - Tailscale / VPN (虚拟专网)
+        - Multiple / Not sure (多种网络或不确定)
     validations:
       required: true

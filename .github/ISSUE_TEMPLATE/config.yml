@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Monis Website
+  - name: Monis Website / 官方网站
     url: https://monislabs.com
-    about: Product overview, setup guide, and downloads
-  - name: Email Support
+    about: Product overview, setup guide, and macOS / TestFlight downloads
+  - name: Self-Hosted Monis Server (Apache 2.0) / 开源自建服务端
+    url: https://github.com/monislabs/coordinator
+    about: Documentation, source code, and issues for self-hosted signaling & STUN deployments
+  - name: Email Support / 邮件支持
     url: mailto:support@monislabs.com
-    about: Private account, billing, or diagnostic inquiries
+    about: Private account, diagnostic, or security inquiries

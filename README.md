@@ -1,43 +1,73 @@
-# Monis
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/monis-hero-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/monis-hero-en-light.svg">
+    <img alt="Monis" src="docs/assets/monis-hero-en-light.svg" width="100%">
+  </picture>
+</p>
 
-**Control your Mac from iPhone and iPad — built natively for the Apple ecosystem.**
+<p align="center">
+  <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-[Website](https://monislabs.com) · [Self-Hosting](https://github.com/monislabs/coordinator) · [Bug Reports](https://github.com/monislabs/monis/issues/new?template=bug_report.yml) · [Feature Requests](https://github.com/monislabs/monis/issues/new?template=feature_request.yml) · [Support](mailto:support@monislabs.com)
+<p align="center">
+  <a href="https://monislabs.com"><img alt="Website" src="https://img.shields.io/badge/Website-monislabs.com-0F172A.svg"></a>
+  <a href="https://monislabs.com/download.html"><img alt="Download" src="https://img.shields.io/badge/Download-macOS_%26_TestFlight-2563EB.svg"></a>
+  <a href="https://github.com/monislabs/coordinator"><img alt="Self-Hosted Server" src="https://img.shields.io/badge/Self--Host-Monis_Server_(Apache_2.0)-059669.svg"></a>
+  <a href="https://github.com/monislabs/monis/issues"><img alt="Issues" src="https://img.shields.io/github/issues/monislabs/monis?color=475569&label=Issues"></a>
+</p>
+
+**Monis** lets you access and control your Mac natively from iPhone, iPad, and another Mac—over local Wi-Fi, 5G cellular, VPN/Tailscale, or across the internet.
+
+This repository is the public home for Monis product documentation, release updates, **[bug reports](https://github.com/monislabs/monis/issues/new?template=bug_report.yml)**, and **[feature requests](https://github.com/monislabs/monis/issues/new?template=feature_request.yml)**. If you want to run your own signaling and STUN server on a private VPS or corporate network, visit our open-source server repository: **[Monis Server (`monislabs/coordinator`)](https://github.com/monislabs/coordinator)**.
 
 ---
 
-## Overview
+## Core Capabilities
 
-Monis is a native macOS companion + iOS/iPadOS client developed by **Monis Labs LLC** for developers, creators, and power users who want responsive, desktop-grade access to their Mac away from their desk.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/monis-capabilities-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/monis-capabilities-en-light.svg">
+    <img alt="Monis Capabilities" src="docs/assets/monis-capabilities-en-light.svg" width="100%">
+  </picture>
+</p>
 
-This public repository is the home for:
-- **Bug reports & feature requests** via [GitHub Issues](https://github.com/monislabs/monis/issues)
-- **Public release notes & downloads** (coming as public builds roll out)
+| Area | What You Get |
+| :--- | :--- |
+| **Desktop & Audio** | Hardware-accelerated `ScreenCaptureKit` capture, `VideoToolbox` H.264/HEVC encoding, `Metal` display rendering, multi-display switching, and silent-gated system audio that never interrupts background music on your phone. |
+| **Touch, Trackpad & Keys** | Instant switching between precision virtual trackpad and direct touch, customizable Mac shortcut bar, full CJK/Latin IME typing, voice input, and remote screen lock/unlock. |
+| **Terminal, Files & Clipboard** | Built-in native PTY terminal (no squinting at tiny desktop text), controlled shared-folder file transfer, and cross-device text/photo clipboard sync. |
+| **Seamless Network Roaming** | Automatic LAN discovery at home plus smooth Wi-Fi <-> 5G roaming and Tailscale/VPN awareness away from your desk. |
+| **Post-Quantum Privacy** | Sessions run directly peer-to-peer between your devices using **NIST FIPS 203 (`X25519MLKEM768`)** hybrid key establishment and **NIST FIPS 204 (`ML-DSA-65 + Ed25519`)** dual signatures. Monis Labs never views, relays, or stores your screen, keystrokes, or files. |
 
-> **Note:** The Monis macOS and iOS/iPadOS apps are closed-source commercial software maintained privately by Monis Labs LLC. The self-hosted signaling & STUN coordinator (**[monislabs/coordinator](https://github.com/monislabs/coordinator)**) is open-source under the Apache License 2.0.
+---
 
-## Highlights
+## Downloads & System Requirements
 
-- **Native Apple Pipeline:** Hardware-accelerated `ScreenCaptureKit` capture, `VideoToolbox` H.264/HEVC encoding/decoding, and `Metal` rendering tuned for sharp text and low latency.
-- **Built for Touch & Trackpad:** Seamless switching between precision virtual trackpad and direct touch, plus Mac shortcuts, system keys, and native IME typing.
-- **Native PTY Terminal:** Jump straight into a fast native shell on your Mac without squinting at a zoomed desktop window.
-- **Files & Clipboard:** Transfer files through a dedicated shared directory and keep clipboard text and photos in sync across paired devices.
-- **Post-Quantum Hybrid End-to-End Security:** Peer authentication and signaling combine **NIST FIPS 203 (`ML-KEM-768 + X25519`)** hybrid key establishment and **NIST FIPS 204 (`ML-DSA-65 + Ed25519`)** dual signatures with explicit Mac-side pairing approval and `256-bit` secrets stored only in your Apple Keychain. Monis Labs LLC never collects, views, or stores your screen, keystrokes, files, or clipboard contents.
+- **Download Monis:** **[monislabs.com/download.html](https://monislabs.com/download.html)** (macOS DMG & iOS/iPadOS TestFlight)
+- **Setup Guide:** **[monislabs.com/guide.html](https://monislabs.com/guide.html)**
+- **Supported Platforms:**
+  - **macOS:** macOS 14.4 Sonoma or later (Apple Silicon & Intel; post-quantum hybrid cryptography active on macOS 26+)
+  - **iPhone & iPad:** iOS 26 / iPadOS 26 or later
 
-## Self-Hosting (Open Source)
+---
 
-Prefer running your own signaling and STUN discovery infrastructure on a private VPS or intranet? Deploy **[monislabs/coordinator](https://github.com/monislabs/coordinator)** (open-source under Apache 2.0, zero media relay, `< 15 MB` static Go binary):
+## Optional Self-Hosting (Open Source, Apache 2.0)
+
+Monis connects across networks automatically out of the box. For teams or individuals who prefer running signaling and STUN discovery on their own server, deploy **[Monis Server](https://github.com/monislabs/coordinator)** (`< 15 MB` RAM static Go binary, zero media relay) in one command:
 
 ```bash
 curl -fsSL https://monislabs.com/selfhost.sh | sudo bash
 ```
 
-Paste the printed single-line **Mac Connection Code** into **Monis on Mac -> Settings -> Connection Service -> Self-Hosted** to connect—works out of the box on bare IPv4/IPv6 servers or custom domains with zero manual certificate setup. Full Docker Compose, `systemd`, and CLI documentation is available at **[github.com/monislabs/coordinator](https://github.com/monislabs/coordinator)**.
+Then paste the printed **`[Mac Connection Code]`** into **Monis on Mac -> Settings -> Connection Service -> Self-Hosted**. Works on bare public IPv4/IPv6 servers or custom domains without manual certificate installation.
 
-## Support & Privacy
+---
 
-- Website: https://monislabs.com
-- Self-Hosted Coordinator (Apache 2.0): https://github.com/monislabs/coordinator
-- Privacy Policy: https://monislabs.com/privacy
-- Terms of Service: https://monislabs.com/terms
-- Email: support@monislabs.com
+## Feedback & Support
+
+- **Report a Bug:** [Open a Bug Report](https://github.com/monislabs/monis/issues/new?template=bug_report.yml)
+- **Request a Feature:** [Open a Feature Request](https://github.com/monislabs/monis/issues/new?template=feature_request.yml)
+- **Email Support:** [support@monislabs.com](mailto:support@monislabs.com)
+- **Privacy & Terms:** [Privacy Policy](https://monislabs.com/privacy.html) | [Terms of Service](https://monislabs.com/terms.html)

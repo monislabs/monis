@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" fill="none">
+  <rect x="1" y="1" width="958" height="330" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  
+  <g transform="translate(28, 24)">
+    <rect x="0" y="0" width="440" height="134" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <circle cx="26" cy="30" r="6" fill="#0284C7"/>
+    <text x="42" y="35" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">原生低延迟桌面与音频</text>
+    <rect x="20" y="50" width="286" height="22" rx="6" fill="#EFF6FF"/>
+    <text x="30" y="65" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#0284C7">ScreenCaptureKit + VideoToolbox + Metal</text>
+    <text x="20" y="95" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">硬件加速 H.264 / HEVC 桌面流，支持多显示器无缝切换，</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">以及按需传输远端系统声音（Mac 静音时零音频包打扰）。</text>
+  </g>
+  <g transform="translate(492, 24)">
+    <rect x="0" y="0" width="440" height="134" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <circle cx="26" cy="30" r="6" fill="#059669"/>
+    <text x="42" y="35" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">专为触控与键鼠交互打磨</text>
+    <rect x="20" y="50" width="286" height="22" rx="6" fill="#ECFDF5"/>
+    <text x="30" y="65" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#059669">Trackpad  |  Direct Touch  |  IME</text>
+    <text x="20" y="95" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">精准虚拟触控板与直触模式自由切换，完整支持 Mac 修饰键、</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">中英日韩输入法、语音输入，以及远程安全锁屏与密码解锁。</text>
+  </g>
+  <g transform="translate(28, 174)">
+    <rect x="0" y="0" width="440" height="134" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <circle cx="26" cy="30" r="6" fill="#0284C7"/>
+    <text x="42" y="35" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">原生终端、文件与剪贴板</text>
+    <rect x="20" y="50" width="286" height="22" rx="6" fill="#EFF6FF"/>
+    <text x="30" y="65" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#0284C7">Native PTY  |  Shared Files  |  Clipboard</text>
+    <text x="20" y="95" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">无需在小屏幕上缩放桌面敲命令，内置独立原生 PTY 终端、</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">受控共享文件夹高速互传，以及跨设备剪贴板图文同步。</text>
+  </g>
+  <g transform="translate(492, 174)">
+    <rect x="0" y="0" width="440" height="134" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <circle cx="26" cy="30" r="6" fill="#059669"/>
+    <text x="42" y="35" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">端到端后量子加密与开源自建</text>
+    <rect x="20" y="50" width="286" height="22" rx="6" fill="#ECFDF5"/>
+    <text x="30" y="65" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#059669">X25519MLKEM768  +  ML-DSA-65</text>
+    <text x="20" y="95" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">首次配对须经 Mac 本机确认，画面与输入全程设备间直连加密；</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#475569">同时提供 Apache 2.0 开源服务端 Monis Server 供私有化部署。</text>
+  </g>
+</svg>
