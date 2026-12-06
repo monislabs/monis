@@ -22,7 +22,7 @@ body:
     id: versions
     attributes:
       label: App & OS versions / 客户端与系统版本
-      placeholder: "e.g., Monis 1.0.0 (261206.6), iOS 26.x, macOS 26.x / 15.x"
+      placeholder: "e.g., Monis 1.0.0 (261206.8), iOS 26.x, macOS 26.x / 15.x"
     validations:
       required: true
   - type: dropdown
