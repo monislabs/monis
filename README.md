@@ -14,13 +14,20 @@ This repository hosts product documentation, **[bug reports](https://github.com/
 
 ## Architecture & Capabilities
 
-| Subsystem | Implementation |
-| :--- | :--- |
-| **Display & Audio** | `ScreenCaptureKit` capture, hardware `VideoToolbox` H.264/HEVC encoding, `Metal` presentation, multi-display switching, and silent-gated system audio (`mixWithOthers`—never interrupts phone music or activates voice-call routing). |
-| **Input & Control** | Precision virtual trackpad and direct-touch modes, customizable Mac shortcut bar, CJK/Latin IME text input, voice dictation, and remote screen lock/unlock. |
-| **Terminal, Files & Clipboard** | Native PTY terminal sessions rendered directly on iOS/iPadOS, scoped shared-directory file transfer, and bidirectional text/image clipboard sync. |
-| **Network Continuity** | Zero-configuration Bonjour discovery on LAN, bounded-latency playout adaptation across 5G, live Wi-Fi <-> cellular roaming without tearing down the session, and automatic Tailscale/VPN interface detection. |
-| **End-to-End Security** | Direct peer-to-peer `DTLS-SRTP` / `SCTP` transport with **NIST FIPS 203 (`X25519MLKEM768`)** hybrid key establishment and **NIST FIPS 204 (`ML-DSA-65 + Ed25519`)** dual signatures. Monis Labs never relays, inspects, or stores your screen, input, or files. |
+**Display & Audio**  
+`ScreenCaptureKit` capture, hardware `VideoToolbox` H.264/HEVC encoding, `Metal` presentation, multi-display switching, and silent-gated system audio (`mixWithOthers` — never interrupts phone music or activates voice-call routing).
+
+**Input & Control**  
+Precision virtual trackpad and direct-touch modes, customizable Mac shortcut bar, CJK/Latin IME text input, voice dictation, and remote screen lock/unlock.
+
+**Terminal, Files & Clipboard**  
+Native PTY terminal sessions rendered directly on iOS/iPadOS, scoped shared-directory file transfer, and bidirectional text/image clipboard sync.
+
+**Network Continuity**  
+Zero-configuration Bonjour discovery on LAN, bounded-latency playout adaptation across 5G, live Wi-Fi <-> cellular roaming without tearing down the session, and automatic Tailscale/VPN interface detection.
+
+**End-to-End Security**  
+Direct peer-to-peer `DTLS-SRTP` / `SCTP` transport with **NIST FIPS 203 (`X25519MLKEM768`)** hybrid key establishment and **NIST FIPS 204 (`ML-DSA-65 + Ed25519`)** dual signatures. Monis Labs never relays, inspects, or stores your screen, input, or files.
 
 ## System Requirements
 
