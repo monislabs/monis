@@ -1,16 +1,16 @@
 <img src="docs/assets/app-icon.png" width="68" height="68" alt="Monis">
 
-# Monis
+# Monis Remote
 
-面向 iPhone、iPad 与 Mac 的原生远程 Mac 访问工具。
+面向 iPhone、iPad 与 Mac 的原生远程 Mac 控制应用 —— 由 **[Monis Labs](https://github.com/monislabs)** 打造。
 
-[English](README.md) · **简体中文** · [monislabs.com](https://monislabs.com/zh-hans/) · [使用指南](https://monislabs.com/zh-hans/guide) · [开源自建服务端](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md) · [问题反馈](https://github.com/monislabs/monis/issues)
+[English](README.md) · **简体中文** · [monislabs.com](https://monislabs.com/zh-hans/) · [使用指南](https://monislabs.com/zh-hans/guide) · [开源自建服务端](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md) · [问题反馈](https://github.com/monislabs/monis-remote/issues) · [X (@monislabs)](https://x.com/monislabs)
 
 ---
 
-**Monis** 让你通过 iPhone、iPad 或另一台 Mac 在局域网 Wi-Fi、5G 蜂窝网络或 Tailscale / VPN 下直接连接并操控自己的 Mac——底层直接基于 macOS 与 iOS 系统级音视频、输入与安全框架构建。
+**Monis Remote**（主屏与程序坞显示名 **Monis**）让你通过 iPhone、iPad 或另一台 Mac 在局域网 Wi-Fi、5G 蜂窝网络或 Tailscale / VPN 下直接连接并操控自己的 Mac——底层直接基于 macOS 与 iOS 系统级音视频、输入与安全框架构建。
 
-本仓库用于汇总产品说明、**[问题反馈（Bug Report）](https://github.com/monislabs/monis/issues/new?template=bug_report.yml)** 与 **[功能建议（Feature Request）](https://github.com/monislabs/monis/issues/new?template=feature_request.yml)**。如需在自有服务器或内网部署信令与 STUN 寻址节点，请参阅开源仓库 **[Monis Server（`monislabs/coordinator`）](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md)**。
+本仓库用于汇总产品说明、**[问题反馈（Bug Report）](https://github.com/monislabs/monis-remote/issues/new?template=bug_report.yml)** 与 **[功能建议（Feature Request）](https://github.com/monislabs/monis-remote/issues/new?template=feature_request.yml)**。如需在自有服务器或内网部署信令与 STUN 寻址节点，请参阅开源仓库 **[Monis Server（`monislabs/coordinator`）](https://github.com/monislabs/coordinator/blob/main/README.zh-CN.md)**。
 
 ## 架构与核心能力
 
@@ -42,7 +42,12 @@ curl -fsSL https://monislabs.com/selfhost.sh | sudo bash
 
 ## 反馈与支持
 
-- **提交问题反馈：** [新建 Bug Report](https://github.com/monislabs/monis/issues/new?template=bug_report.yml)
-- **提交功能建议：** [新建 Feature Request](https://github.com/monislabs/monis/issues/new?template=feature_request.yml)
+- **提交问题反馈：** [新建 Bug Report](https://github.com/monislabs/monis-remote/issues/new?template=bug_report.yml)
+- **提交功能建议：** [新建 Feature Request](https://github.com/monislabs/monis-remote/issues/new?template=feature_request.yml)
+- **所属工作室：** [Monis Labs](https://github.com/monislabs) · [X (@monislabs)](https://x.com/monislabs)
 - **支持邮箱：** [support@monislabs.com](mailto:support@monislabs.com) · **安全上报：** [security@monislabs.com](mailto:security@monislabs.com)
 - **法律条款：** [隐私政策](https://monislabs.com/zh-hans/privacy) · [服务条款](https://monislabs.com/zh-hans/terms)
+
+---
+
+<sub>A product by <a href="https://github.com/monislabs">Monis Labs</a> · © 2026 Monis Labs LLC · Albuquerque, NM</sub>
